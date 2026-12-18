@@ -1,0 +1,54 @@
+Metro Mitra is your simple, friendly guide to the Delhi Metro — in Hindi and English.
+
+Plan your trip, check the fare, find the right gate and never get lost at an interchange again. Every station name is shown in both हिंदी and English, and you can switch the whole app to Hindi with one tap.
+
+🚇 ROUTE PLANNER
+• Find the fastest route or the one with the fewest line changes
+• Clear step-by-step directions: where to board, where to change, where to get off
+• See the train direction ("towards…") for every leg
+• Journey time, number of stops and interchanges at a glance
+• View every station on your route with estimated arrival times
+
+💰 FARE CALCULATOR
+• Weekday and Sunday/holiday fares
+• Fares based on the shortest track distance
+• Airport Express fares included
+
+🗺️ METRO MAP
+• Interactive map of the network with station names in Hindi and English
+• Zoom, pan and search for any station
+• Tap a station to see its lines and details
+
+🚪 STATION GATES & INFO
+• Gate numbers for 230 stations, with what each gate leads to
+• Step-free (wheelchair) gates and currently closed gates marked
+• Lines, first/last train timings, nearby landmarks and facilities
+• One-tap walking directions to any station
+
+📍 NEARBY STATIONS
+• Find the closest metro stations using your location
+• Walking distance and time to the nearest station
+
+⏰ TRAIN TIMINGS
+• First and last train times by station, line and direction
+• Weekday and Sunday timings
+
+📘 HELPFUL GUIDES
+• Smart card recharge options and WhatsApp QR ticket steps
+• Tourist places and their nearest metro stations
+• Metro access to major railway stations
+• Travel tips, parking information and banned items
+
+LINES COVERED
+Red, Yellow, Blue, Green, Violet, Pink, Magenta, Grey and Airport Express lines.
+
+WORKS OFFLINE
+Routes, fares, the map and station information work without internet. Location is used only to find stations near you and is never stored or shared.
+
+Why Metro Mitra?
+• Bilingual — Hindi and English everywhere
+• Clean, easy-to-read design with large text
+• Fast and lightweight, no sign-up needed
+
+DISCLAIMER
+Metro Mitra is an independent app and is not affiliated with, endorsed by or connected to Delhi Metro Rail Corporation (DMRC). Fares, timings and journey times are indicative — please confirm with DMRC before travel. Gate details are sourced from DMRC's public website; station locations and Hindi names © OpenStreetMap contributors (ODbL).
